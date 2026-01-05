@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>織豬 - 編織手作專門店</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft JhengHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f8b4b4 0%, #ff9a9e 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%);
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #2d3436;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #636e72;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background: #ff7675;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2d3436;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+        
+        /* 圖片尺寸為 1024x1536 (直向)，會自動裁切顯示中央部分 */
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-info h3 {
+            margin-bottom: 0.5rem;
+            color: #2d3436;
+        }
+
+        .product-info p {
+            color: #636e72;
+        }
+
+        .about {
+            background: #f5f5f5;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact {
+            background: linear-gradient(135deg, #74b9ff 0%, #a29bfe 100%);
+            color: white;
+            padding: 4rem 2rem;
+        }
+
+        .contact-info {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin: 1.5rem 0;
+            font-size: 1.2rem;
+        }
+
+        .contact-item span {
+            font-size: 1.5rem;
+        }
+
+        footer {
+            background: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐷 織豬</div>
+            <ul class="nav-links">
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#products">產品</a></li>
+                <li><a href="#about">關於我們</a></li>
+                <li><a href="#contact">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>歡迎來到織豬編織世界</h1>
+        <p>手作溫暖，編織幸福</p>
+        <a href="#products" class="btn">探索產品</a>
+    </section>
+
+    <section id="products" class="section">
+        <h2 class="section-title">精選商品</h2>
+        <div class="products">
+            <!-- 產品1：精選毛線 -->
+            <div class="product-card">
+                <img src="01.png" alt="精選毛線" class="product-img">
+                <!-- 請將您的毛線照片命名為 yarn.jpg 並放在 images 資料夾中 -->
+                <div class="product-info">
+                    <h3>精選毛線</h3>
+                    <p>各式顏色與材質的優質毛線,讓您的作品更加出色</p>
+                </div>
+            </div>
+            
+            <!-- 產品2：編織工具 -->
+            <div class="product-card">
+                <img src="02.png" alt="編織工具" class="product-img">
+                <!-- 請將您的工具照片命名為 tools.jpg 並放在 images 資料夾中 -->
+                <div class="product-info">
+                    <h3>編織工具</h3>
+                    <p>專業級編織針、鉤針等工具,提升編織效率</p>
+                </div>
+            </div>
+            
+            <!-- 產品3：手作成品 -->
+            <div class="product-card">
+                <img src="03.png" alt="手作成品" class="product-img">
+                <!-- 請將您的成品照片命名為 products.jpg 並放在 images 資料夾中 -->
+                <div class="product-info">
+                    <h3>手作成品</h3>
+                    <p>精心製作的圍巾、帽子、毛衣等溫暖小物</p>
+                </div>
+            </div>
+            
+            <!-- 產品4：編織教學 -->
+            <div class="product-card">
+                <img src="04.png" alt="編織教學" class="product-img">
+                <!-- 請將您的教學照片命名為 teaching.jpg 並放在 images 資料夾中 -->
+                <div class="product-info">
+                    <h3>編織教學</h3>
+                    <p>從基礎到進階的編織課程,讓您快速上手</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2 class="section-title">關於織豬</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; color: #636e72;">
+                織豬編織店成立於台北陽明山，致力於推廣手作編織文化。我們提供高品質的編織材料、工具與教學服務，希望將編織的溫暖與樂趣帶給每一位熱愛手作的朋友。無論您是初學者還是經驗豐富的編織達人，都能在這裡找到適合的商品與靈感。
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-info">
+            <h2 class="section-title">聯絡我們</h2>
+            <div class="contact-item">
+                <span>📍</span>
+                <div>臺北市11114陽明山華岡路55號</div>
+            </div>
+            <div class="contact-item">
+                <span>📞</span>
+                <div>電話：(敬請期待)</div>
+            </div>
+            <div class="contact-item">
+                <span>🕒</span>
+                <div>營業時間：週一至週日 10:00-19:00</div>
+            </div>
+            <div class="contact-item">
+                <span>✉️</span>
+                <div>Email: info@zhizhu.com</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 織豬編織店 版權所有</p>
+    </footer>
+
+    <script>
+        // 平滑滾動效果
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // 產品卡片點擊效果
+        document.querySelectorAll('.product-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 200);
+            });
+        });
+
+        // 滾動時導航欄效果
+        let lastScroll = 0;
+        const header = document.querySelector('header');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.style.background = 'linear-gradient(135deg, #e17676 0%, #ff7675 100%)';
+            } else {
+                header.style.background = 'linear-gradient(135deg, #f8b4b4 0%, #ff9a9e 100%)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script>
+</body>
+</html>
